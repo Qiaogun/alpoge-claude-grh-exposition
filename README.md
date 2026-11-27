@@ -4,6 +4,8 @@
 **Status:** draft, 27 November 2026
 **File:** [`exposition_en_a4-narrow.pdf`](exposition_en_a4-narrow.pdf) (English, A4 with 2.5 cm margins, 211 pages)
 
+**[⬇ Download the PDF](https://github.com/Qiaogun/alpoge-claude-grh-exposition/raw/main/exposition_en_a4-narrow.pdf)**
+
 [中文说明见下方](#中文说明)
 
 ## What this is
@@ -33,7 +35,7 @@ The text of this exposition is licensed under the [Creative Commons Attribution 
 ## 中文说明
 
 **作者：** Dabi Wei　**状态：** 草稿，2026 年 11 月 27 日
-**文件：** `exposition_en_a4-narrow.pdf`（英文，A4、四边 2.5 cm 页边，211 页）
+**文件：** `exposition_en_a4-narrow.pdf`（英文，A4、四边 2.5 cm 页边，211 页）　[点此下载 PDF](https://github.com/Qiaogun/alpoge-claude-grh-exposition/raw/main/exposition_en_a4-narrow.pdf)
 
 本文是对 Levent Alpöge 与 Claude（Anthropic）合作得到的黎曼猜想及 Dirichlet *L* 函数广义黎曼猜想之证明的人类可读说明。该证明是一个 Lean 4 开发；本文依据 Luke Sernau（Anthropic）整理的精简版：[lsernau/grh-lean](https://github.com/lsernau/grh-lean) 的 `grh-compact` 目录，commit `72fead10`。文中每条定义和结果都标出对应的 Lean 声明名，附录 B 是全部声明的索引；Lean 开发中标为文献已知的结果收在附录 A，只引用、不重证。
 
